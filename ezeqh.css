@@ -1,0 +1,367 @@
+* {
+    font-family:Arial, Helvetica, sans-serif;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter";
+    font-size: 18px;
+    background-color: #141414;
+    color: #FFF;
+}
+
+.conteiner {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+   
+}
+
+
+
+.logo a{
+    display: inline-flex;
+    align-items: center;
+    font-family: "Calistoga";
+    font-weight: 200;
+   font-size: 36px;
+   text-decoration: none;
+   color: #FFF;
+   padding: 0 50px;
+}
+
+.logo span {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #FE6A0F;
+    border-radius: 50%;
+    margin: 0px 7px;
+}
+
+
+
+/* HEADER */
+
+header .conteiner {
+    display: flex;
+    align-items: center;
+    padding-top: 45px;
+    padding-bottom: 45px;
+    gap: 50px;
+    
+}
+
+header nav {
+    display: flex;
+    flex: 1;
+    align-items: center;
+}
+
+header nav .leftside {
+    display: flex;
+    flex: 1;
+}
+
+header nav li {
+    margin: 0 35px;
+}
+
+
+header nav li a {
+    color: #FFF;
+    text-decoration: none;
+}
+
+header nav li a:hover {
+    color: #999;
+}
+
+header nav .button {
+    display: block;
+    text-decoration: none; 
+    border: solid #FFF 1px;
+    color: #FFF;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+header nav .button:hover {
+    color: #999;
+    border-color:#999;
+}
+
+.menu {
+    display: none;
+    flex: 1;
+    justify-content: flex-end;
+  
+}
+
+.menu .menu__icon{
+    width: 32px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.menu .menu__icon div {
+    height: 6px;
+    background-color: #FFF;
+    
+}
+
+.hero .conteiner {
+    display: flex;
+}
+
+.hero .leftside,
+.hero .rightside {
+    flex: 1;
+}
+
+.hero .leftside {
+    padding-bottom: 150px; 
+}
+
+.hero .rightside {
+    text-align: center;
+}
+
+.hero .rightside img {
+    width: auto;
+    height: 550px;
+}
+
+.hero h1 {
+    font-family: 'Calistoga';
+    font-size: 72px;
+    line-height: 74px;
+    font-weight: 100;
+    margin-top: 50px;
+}
+
+.hero p {
+    margin: 40px 0;
+    font-size: 20px;
+    line-height: 26px;
+    
+}
+
+.hero .button {
+    text-decoration: none;
+    display: inline-block;
+    background-color: #FE6A0F;
+    font-weight: 500px;
+    color:#FFF;
+    padding: 15px 80px;
+    border-radius: 5px;
+}
+
+.hero .button:hover {
+    opacity: 0.8;
+}
+
+/*
+BUSCA
+*/
+.busca {
+    margin-top: -100px;
+    background-color: #1f1f1f;
+    padding: 80px 0;
+}
+
+.busca .busca__title {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.busca .buscasides {
+    display: flex;
+    gap: 100px;
+    margin-top: 30px;
+}
+
+.busca .leftside, .busca .rightside {
+    flex: 1;
+}
+
+.leftside input {
+    width: 100%;
+    padding: 20px;
+    padding-left: 60px;
+    outline: none;
+    border: 0;
+    background-color: #2b2b2b;
+    color: #FFF;
+    border-radius: 5px;
+    background-image: url(/assets/images/searchIcon.png);
+    background-repeat: no-repeat;
+    background-position: 20px center;
+}
+
+.rightside select {
+    width: 100%;
+    padding: 20px;
+    outline: none;
+    border: 0;
+    background-color: #2b2b2b;
+    color: #FFF;
+    border-radius: 5px;
+    border-right: 5px solid transparent; 
+}
+
+
+/*
+MAIN
+*/
+.products-grid {
+    padding: 30px 0px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.product-item {
+
+    text-decoration: none;
+    color: #FFF;
+   
+   
+}
+
+.product-item .warning {
+    position: absolute;
+    background-color: #FE6A0F;
+    padding: 7px;
+    font-size: 15px;
+    border-radius: 5px;
+    margin: 30px;
+    
+}
+
+.product-item .photo img {
+    width: auto;
+    height: 180px;
+}
+
+.product-item .photo {
+    padding: 30px 0;
+    text-align: center;
+    background-color: #2b2b2b;
+     border-top-left-radius: 5px;
+     border-top-right-radius: 5px;
+}
+
+.product-category {
+    line-height: 30px;
+}
+
+.product-item .info {
+    margin-top: -70px;
+    padding: 70px 30px;
+    background-color: #1f1f1f;
+    border-bottom-left-radius: 5px;
+     border-bottom-right-radius: 5px;
+}
+
+.product-name {
+    font-family: "Calistoga";
+    font-size: 30px;
+}
+
+.product-price {
+    font-weight: bold;
+    font-size: 25px;
+    color: #FE6A0F;
+    font-family: "Inter";
+    line-height: 40px;
+}
+
+/*
+FOOTER
+*/
+
+footer {
+    background-color: #1f1f1f;
+    color: #5F5F5F;
+    padding: 30px 0px;
+}
+
+footer .conteiner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+footer .footer_copy {
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 920px) {
+    header nav {
+        display: none;
+    }
+    header .menu{
+        display: flex;
+        padding: 0 20px;
+    }
+    .hero .conteiner {
+        flex-direction: column;
+    }
+    .hero .leftside {
+        text-align: center;
+        padding-bottom: 30px;
+    }
+    .hero .rightside {
+        padding-bottom: 50px;
+    }
+    .hero .rightside img {
+        height: 300px;
+    }
+    .hero h1 {
+        font-size: 44px;
+        line-height: 50px;
+    }
+    .busca{
+        padding-bottom: 30px;
+    }
+    .busca .busca__title {
+        align-items: center;
+    }
+    .busca .buscasides {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .product-item .photo img {
+        height: 200px
+    }
+    .logo a {
+        padding: 0 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .products-grid{
+         grid-template-columns: 1fr;
+    }
+    footer .conteiner {
+        flex-direction: column;
+        gap: 10px
+    }
+}
